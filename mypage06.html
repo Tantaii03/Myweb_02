@@ -1,0 +1,112 @@
+```html
+<!doctype html>
+
+<html lang="th">
+  <head>
+    <!-- กำหนดชุดอักขระให้รองรับภาษาไทย -->
+    <meta charset="UTF-8" />
+
+    <!-- รองรับการแสดงผลบนหน้าจอขนาดต่าง ๆ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ชื่อที่แสดงบนแท็บของ Browser -->
+    <title>HTML Table</title>
+
+    <style>
+      /* กำหนดเส้นขอบและความกว้างของตาราง
+         แทนการใช้ border และ width attribute ใน HTML */
+      table {
+        width: 400px;
+        border-collapse: collapse;
+      }
+
+      td {
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HTML: Table Tag (block) -->
+
+    <!--
+      ตารางปกติ:
+      ทุกแถวมีจำนวนคอลัมน์เท่ากัน
+    -->
+    <table>
+      <tr>
+        <td>a</td>
+        <td>b</td>
+        <td>c</td>
+        <td>d</td>
+      </tr>
+
+      <tr>
+        <td>e</td>
+        <td>f</td>
+        <td>g</td>
+        <td>h</td>
+      </tr>
+
+      <tr>
+        <td>i</td>
+        <td>j</td>
+        <td>k</td>
+        <td>j</td>
+      </tr>
+
+      <tr>
+        <td>m</td>
+        <td>n</td>
+        <td>o</td>
+        <td>p</td>
+      </tr>
+    </table>
+
+    <br />
+    <br />
+    <br />
+
+    <!--
+      ตารางที่มีการรวมเซลล์
+      colspan = รวมคอลัมน์
+      rowspan = รวมแถว
+    -->
+    <table>
+      <tr>
+        <!-- รวม 2 คอลัมน์ -->
+        <td colspan="2">a</td>
+        <td>b</td>
+        <td>c</td>
+      </tr>
+
+      <tr>
+        <!-- รวม 2 แถว -->
+        <td rowspan="2">d</td>
+        <td>e</td>
+
+        <!-- รวม 2 คอลัมน์ -->
+        <td colspan="2">f</td>
+      </tr>
+
+      <tr>
+        <!-- รวม 2 คอลัมน์ -->
+        <td colspan="2">g</td>
+
+        <!-- รวม 2 แถว -->
+        <td rowspan="2">h</td>
+      </tr>
+
+      <tr>
+        <td>i</td>
+        <td>j</td>
+        <td>k</td>
+      </tr>
+    </table>
+
+    <br />
+    <br />
+    <br />
+  </body>
+</html>
+```

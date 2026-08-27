@@ -1,0 +1,94 @@
+```html
+<!doctype html>
+
+<html lang="th">
+  <head>
+    <!-- กำหนดชุดอักขระให้รองรับภาษาไทย -->
+    <meta charset="UTF-8" />
+
+    <!-- รองรับการแสดงผลบนหน้าจอขนาดต่าง ๆ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ชื่อที่แสดงบนแท็บของ Browser -->
+    <title>HTML List Tags</title>
+  </head>
+
+  <body>
+    <!-- HTML: List Tags (block) -->
+
+    <!--
+      Ordered List: รายการแบบมีลำดับ
+      type ที่สามารถใช้ได้: 1, A, a, I, i
+    -->
+
+    <!-- รายการแบบตัวเลข -->
+    <ol>
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ol>
+
+    <!-- รายการแบบตัวอักษรภาษาอังกฤษตัวพิมพ์ใหญ่ -->
+    <ol type="A">
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ol>
+
+    <!-- รายการแบบเลขโรมันตัวพิมพ์เล็ก -->
+    <ol type="i">
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ol>
+
+    <!--
+      Unordered List: รายการแบบไม่มีลำดับ
+      รูปแบบ bullet ที่นิยมใช้: disc, circle, square
+    -->
+
+    <!-- Bullet แบบปกติ -->
+    <ul>
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ul>
+
+    <!--
+      หมายเหตุ:
+      การกำหนด type="circle" และ type="square"
+      เป็นรูปแบบเก่าที่ไม่แนะนำใน HTML5
+      ปัจจุบันควรใช้ CSS เช่น list-style-type แทน
+    -->
+
+    <!-- Bullet แบบวงกลม -->
+    <ul type="circle">
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ul>
+
+    <!-- Bullet แบบสี่เหลี่ยม -->
+    <ul type="square">
+      <li>Hello....</li>
+      <li>Hi....</li>
+      <li>Hey....</li>
+    </ul>
+
+    <!--
+      Description List: รายการแบบคำอธิบาย
+      dl = Description List
+      dt = Description Term
+      dd = Description Details
+    -->
+
+    <dl>
+      <dt>SAU</dt>
+      <dd>Southeast Asia University.......</dd>
+
+      <dt>IoT</dt>
+      <dd>Internet of Things........</dd>
+    </dl>
+  </body>
+</html>
+```

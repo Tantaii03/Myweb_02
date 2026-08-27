@@ -1,0 +1,280 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Table Test</title>
+
+    <style>
+      /*
+        กำหนดขนาดตารางให้ใกล้เคียงกับภาพโจทย์
+        ตารางมีทั้งหมด 7 คอลัมน์ และ 8 แถว
+      */
+      table {
+        width: 511px;
+        height: 558px;
+        border-collapse: collapse;
+        table-layout: fixed;
+        margin: 30px auto;
+      }
+
+      /*
+        กำหนดความหนาของเส้นตาราง
+      */
+      td {
+        border: 2px solid black;
+        padding: 0;
+      }
+
+      /*
+        กำหนดความกว้างของแต่ละคอลัมน์
+        โดยอ้างอิงจากสัดส่วนในภาพ
+      */
+      col:nth-child(1) {
+        width: 74px;
+      }
+
+      col:nth-child(2) {
+        width: 81px;
+      }
+
+      col:nth-child(3) {
+        width: 64px;
+      }
+
+      col:nth-child(4) {
+        width: 73px;
+      }
+
+      col:nth-child(5) {
+        width: 73px;
+      }
+
+      col:nth-child(6) {
+        width: 73px;
+      }
+
+      col:nth-child(7) {
+        width: 74px;
+      }
+
+      /*
+        กำหนดความสูงของแต่ละแถว
+        เพื่อให้สัดส่วนใกล้เคียงกับภาพตัวอย่าง
+      */
+      tr:nth-child(1) {
+        height: 71px;
+      }
+
+      tr:nth-child(2) {
+        height: 69px;
+      }
+
+      tr:nth-child(3) {
+        height: 69px;
+      }
+
+      tr:nth-child(4) {
+        height: 71px;
+      }
+
+      tr:nth-child(5) {
+        height: 69px;
+      }
+
+      tr:nth-child(6) {
+        height: 70px;
+      }
+
+      tr:nth-child(7) {
+        height: 69px;
+      }
+
+      tr:nth-child(8) {
+        height: 70px;
+      }
+
+      /*
+        จัดตำแหน่งหัวข้อให้อยู่กึ่งกลาง
+      */
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      h1 {
+        margin-top: 35px;
+        margin-bottom: 25px;
+      }
+
+      h2 {
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- หัวข้อด้านบนของตาราง -->
+    <h1>MY TABLE TEST</h1>
+
+    <!-- ข้อความตามภาพตัวอย่าง -->
+    <h2>^_^</h2>
+
+    <!--
+      ตารางตามภาพโจทย์
+
+      colspan = รวม Cell ในแนวนอน
+      rowspan = รวม Cell ในแนวตั้ง
+    -->
+    <table>
+      <colgroup>
+        <col />
+        <col />
+        <col />
+        <col />
+        <col />
+        <col />
+        <col />
+      </colgroup>
+
+      <!-- ==================== Row 1 ==================== -->
+      <tr>
+        <!-- Column 1 -->
+        <td></td>
+
+        <!-- Column 2-3 / Row 1-2 -->
+        <td colspan="2" rowspan="2"></td>
+
+        <!-- Column 4 -->
+        <td></td>
+
+        <!-- Column 5-6 -->
+        <td colspan="2"></td>
+
+        <!-- Column 7 / Row 1-5 -->
+        <td rowspan="5"></td>
+      </tr>
+
+      <!-- ==================== Row 2 ==================== -->
+      <tr>
+        <!-- Column 1 -->
+        <td></td>
+
+        <!-- Column 2-3 ถูกใช้โดย rowspan จาก Row 1 -->
+
+        <!-- Column 4 -->
+        <td></td>
+
+        <!-- Column 5 -->
+        <td></td>
+
+        <!-- Column 6 / Row 2-4 -->
+        <td rowspan="3"></td>
+
+        <!-- Column 7 ถูกใช้โดย rowspan จาก Row 1 -->
+      </tr>
+
+      <!-- ==================== Row 3 ==================== -->
+      <tr>
+        <!-- Column 1 / Row 3-5 -->
+        <td rowspan="3"></td>
+
+        <!-- Column 2 -->
+        <td></td>
+
+        <!-- Column 3-5 / Row 3-4 -->
+        <td colspan="3" rowspan="2"></td>
+
+        <!-- Column 6 ถูกใช้โดย rowspan จาก Row 2 -->
+
+        <!-- Column 7 ถูกใช้โดย rowspan จาก Row 1 -->
+      </tr>
+
+      <!-- ==================== Row 4 ==================== -->
+      <tr>
+        <!-- Column 1 ถูกใช้โดย rowspan จาก Row 3 -->
+
+        <!-- Column 2 -->
+        <td></td>
+
+        <!-- Column 3-5 ถูกใช้โดย rowspan จาก Row 3 -->
+
+        <!-- Column 6 ถูกใช้โดย rowspan จาก Row 2 -->
+
+        <!-- Column 7 ถูกใช้โดย rowspan จาก Row 1 -->
+      </tr>
+
+      <!-- ==================== Row 5 ==================== -->
+      <tr>
+        <!-- Column 1 ถูกใช้โดย rowspan จาก Row 3 -->
+
+        <!-- Column 2-3 -->
+        <td colspan="2"></td>
+
+        <!-- Column 4 / Row 5-6 -->
+        <td rowspan="2"></td>
+
+        <!-- Column 5 -->
+        <td></td>
+
+        <!-- Column 6 -->
+        <td></td>
+
+        <!-- Column 7 ถูกใช้โดย rowspan จาก Row 1 -->
+      </tr>
+
+      <!-- ==================== Row 6 ==================== -->
+      <tr>
+        <!-- Column 1 -->
+        <td></td>
+
+        <!-- Column 2 -->
+        <td></td>
+
+        <!-- Column 3 -->
+        <td></td>
+
+        <!-- Column 4 ถูกใช้โดย rowspan จาก Row 5 -->
+
+        <!-- Column 5-6 / Row 6-7 -->
+        <td colspan="2" rowspan="2"></td>
+
+        <!-- Column 7 -->
+        <td></td>
+      </tr>
+
+      <!-- ==================== Row 7 ==================== -->
+      <tr>
+        <!-- Column 1-3 / Row 7-8 -->
+        <td colspan="3" rowspan="2"></td>
+
+        <!-- Column 4 -->
+        <td></td>
+
+        <!-- Column 5-6 ถูกใช้โดย rowspan จาก Row 6 -->
+
+        <!-- Column 7 / Row 7-8 -->
+        <td rowspan="2"></td>
+      </tr>
+
+      <!-- ==================== Row 8 ==================== -->
+      <tr>
+        <!-- Column 1-3 ถูกใช้โดย rowspan จาก Row 7 -->
+
+        <!-- Column 4 -->
+        <td></td>
+
+        <!-- Column 5 -->
+        <td></td>
+
+        <!-- Column 6 -->
+        <td></td>
+
+        <!-- Column 7 ถูกใช้โดย rowspan จาก Row 7 -->
+      </tr>
+    </table>
+  </body>
+</html>

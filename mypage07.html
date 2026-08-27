@@ -1,0 +1,56 @@
+```html id="g1m9xq"
+<!doctype html>
+
+<html lang="th">
+  <head>
+    <!-- กำหนดชุดอักขระให้รองรับภาษาไทย -->
+    <meta charset="UTF-8" />
+
+    <!-- รองรับการแสดงผลบนหน้าจอขนาดต่าง ๆ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ชื่อที่แสดงบนแท็บของ Browser -->
+    <title>HTML Anchor and Link</title>
+  </head>
+
+  <body>
+    <!-- HTML: Anchor / Link Tag (inline) -->
+
+    <!--
+      ลิงก์ไปยังหน้าอื่นภายใน Project เดียวกัน
+      ใช้ Relative Path เพื่อระบุตำแหน่งของไฟล์
+    -->
+
+    <a href="./mypage01.html">Go to Page 01</a>
+    |
+    <a href="./mypage02.html">Go to Page 02</a>
+    |
+    <a href="./mypage03.html" target="_blank" rel="noopener noreferrer">
+      Go to Page 03
+    </a>
+
+    <br />
+    <br />
+
+    <!--
+      ลิงก์ไปยังเว็บไซต์ภายนอก Project
+      ใช้ Absolute URL
+    -->
+
+    <a href="https://www.google.com">Go to Google</a>
+    |
+    <a href="https://www.sanook.com">Go to Sanook</a>
+
+    <br />
+    <br />
+
+    <!--
+      สามารถใช้รูปภาพเป็น Link ได้
+      เมื่อคลิกที่รูปภาพ จะไปยังเว็บไซต์ Google
+    -->
+    <a href="https://www.google.com">
+      <img src="./images/pic4.jpg" alt="PIC 1" width="200" />
+    </a>
+  </body>
+</html>
+```
